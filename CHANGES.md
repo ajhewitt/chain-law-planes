@@ -4,6 +4,8 @@
 
 Every theorem, lemma, proposition, example, remark, appendix and equation that version 2 numbered keeps its number.
 
+- Remark 4.1(b): the transition possibilities on planes that are not Moufang do not come from transition probabilities on the plane, as limits or as orders of magnitude, since the plane carries none; on the plane of an anisotropic Hermitian space of dimension 3 the symmetric ones are the absolute values of q(v)⁻¹q(v_P), and over ℚ(t), for forms whose coefficients have positive lowest terms, the transition possibility of the t-adic absolute value is a limit of transition probabilities (Proposition 4.11 of the companion paper and the discussion after it).
+
 ## Version 2 (December 2026)
 
 Every theorem, lemma, proposition, example, remark, appendix and equation that version 1 numbered keeps its number.
