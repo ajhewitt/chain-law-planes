@@ -1,0 +1,5 @@
+Part 1: |K| = 98, |K'| = 98, 9604 pairs checked
+Part 1 control: sector adjacent to K': 3024 of 4802 pairs violate the identity
+Part 2: 2930 random (p, phi, n); depth j < n in 2265 cases, j = n in 665
+
+15864 checks, 0 failures

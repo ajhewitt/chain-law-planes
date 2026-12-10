@@ -1,0 +1,44 @@
+Run: 2026-12-06 17:38 UTC, Python 3.13.18 (standard library only)
+
+$ python3 -I -B gauge_edge_check.py
+--- E1, E2: the gauges are diagonal norms
+PASS E1 nu_3(q(v)) = min(2 min(nu(v1), nu(v2)), 1 + 2 nu(v3)) on 3000 vectors
+PASS E2 N_s = D_s for s = -1/2, -1/4, 0, 1/4, 1/2 on 3000 vectors
+--- E3: (N2) on orthogonal pairs
+PASS E3a D_s satisfies (N2) on 3002 orthogonal pairs for s = -1/2, ..., 1/2
+PASS E3b D_s violates (N2) for s = -3/4 and for s = 3/4 (counts [14, 40])
+--- E4: the polarity sends D_s to D_{-s}
+PASS E4a the dual norm of D_s, transported by q, is D_{-s} (closed form)
+PASS E4b sampled w never exceed the closed form, and a basis vector attains it
+PASS E4c among s = -1/2, ..., 1/2 only s = 0 gives a norm fixed by the polarity
+--- E5: the ends of the edge are adjacent vertices
+PASS E5 unit balls: D_{1/2} -> Z_3^3, D_{-1/2} -> Z_3 + Z_3 + 3^(-1) Z_3 (index 3)
+--- E6: the gauge times its image is |q|
+PASS E6 N_s(w) N_{-s}(w) = |q(w)|_3 on 3000 vectors for s = -1/2, ..., 1/2
+PASS E6b Pi_{N_s}(x, y) = |<v,w>| / (N_s(v) N_{-s}(w)) <= 1 on 1500 pairs
+10 checks, 0 failed
+
+$ python3 -I -B gauge_edge_check.py --mutate
+--- E1, E2: the gauges are diagonal norms
+PASS E1 nu_3(q(v)) = min(2 min(nu(v1), nu(v2)), 1 + 2 nu(v3)) on 3000 vectors
+PASS E2 N_s = D_s for s = -1/2, -1/4, 0, 1/4, 1/2 on 3000 vectors
+--- E3: (N2) on orthogonal pairs
+PASS E3a D_s satisfies (N2) on 3002 orthogonal pairs for s = -1/2, ..., 1/2
+PASS E3b D_s violates (N2) for s = -3/4 and for s = 3/4 (counts [14, 40])
+--- E4: the polarity sends D_s to D_{-s}
+PASS E4a the dual norm of D_s, transported by q, is D_{-s} (closed form)
+PASS E4b sampled w never exceed the closed form, and a basis vector attains it
+PASS E4c among s = -1/2, ..., 1/2 only s = 0 gives a norm fixed by the polarity
+--- E5: the ends of the edge are adjacent vertices
+PASS E5 unit balls: D_{1/2} -> Z_3^3, D_{-1/2} -> Z_3 + Z_3 + 3^(-1) Z_3 (index 3)
+--- E6: the gauge times its image is |q|
+PASS E6 N_s(w) N_{-s}(w) = |q(w)|_3 on 3000 vectors for s = -1/2, ..., 1/2
+PASS E6b Pi_{N_s}(x, y) = |<v,w>| / (N_s(v) N_{-s}(w)) <= 1 on 1500 pairs
+--- mutations
+detected M1: "the polarity fixes D_{1/4}" is false
+detected M2: "(N2) holds for s = 3/4" is false
+detected M3: "N_s = D_s for s = 3/4" is false
+detected M4: "the dual of D_s is D_s" is false for s = 1/2
+detected M5: "D_s(w) D_{-s}(w) = |q(w)|" is false for s = 3/4
+10 checks, 0 failed
+5 mutated checks, 0 missed

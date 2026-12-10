@@ -1,0 +1,7 @@
+Part A: 5616 Pappus hexagons of PG(2,3); flags reached: 52; hexagons per flag: [108]
+Part B: Z/9: adapted hexagons 20000, Pappus failed in 0
+Part B: F3[t]/t^2: adapted hexagons 20000, Pappus failed in 0
+Part B control: F9[t;Frob]/t^2: Pappus failed in 698 of 1193 configurations with unit denominators
+Part C: lattice model, 2000 rounds
+
+844339 checks, 0 failures

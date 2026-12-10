@@ -1,0 +1,2 @@
+10 random configurations, 10 with a non-zero associator (a, m, k), 10 with a non-zero associator term in the trace formula; 510 checks
+all checks passed

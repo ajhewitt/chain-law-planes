@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Transition probabilities on orthocomplemented projective planes"
+version: "2"
+license: CC-BY-4.0
+repository-code: "https://github.com/ajhewitt/chain-law-planes"
+authors:
+  - family-names: Hewitt
+    given-names: Alastair
+    affiliation: "antÉ – Institute for Research in Anticipatory Systems"
+    email: hewitt@ante.institute
+    orcid: "https://orcid.org/0009-0005-0373-993X"
+keywords:
+  - transition probability
+  - chain law
+  - orthocomplemented projective plane
+  - Moufang plane
+  - octonionic projective plane
+  - Euclidean Jordan algebra
+  - third-order interference
+  - test space
+  - triangle building
+  - polarity
+preferred-citation:
+  type: article
+  title: "Transition probabilities on orthocomplemented projective planes"
+  status: preprint
+  year: 2026
+  authors:
+    - family-names: Hewitt
+      given-names: Alastair
+      orcid: "https://orcid.org/0009-0005-0373-993X"

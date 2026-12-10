@@ -1,0 +1,48 @@
+seed 5, subalgebra C:
+trial 0: done
+trial 1: done
+trial 2: done
+trial 3: done
+trial 4: done
+subalgebra C: 60 checks
+all checks passed
+seed 77, subalgebra C:
+trial 0: done
+trial 1: done
+trial 2: done
+trial 3: done
+trial 4: done
+subalgebra C: 60 checks
+all checks passed
+seed 5, subalgebra H:
+trial 0: done
+trial 1: done
+trial 2: done
+trial 3: done
+trial 4: done
+subalgebra H: 60 checks
+all checks passed
+seed 77, subalgebra H:
+trial 0: done
+trial 1: done
+trial 2: done
+trial 3: done
+trial 4: done
+subalgebra H: 60 checks
+all checks passed
+seed 5, subalgebra O:
+trial 0: done
+trial 1: done
+trial 2: done
+trial 3: done
+trial 4: done
+subalgebra O: 60 checks
+all checks passed
+seed 77, subalgebra O:
+trial 0: done
+trial 1: done
+trial 2: done
+trial 3: done
+trial 4: done
+subalgebra O: 60 checks
+all checks passed

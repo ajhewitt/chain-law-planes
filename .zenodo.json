@@ -1,0 +1,29 @@
+{
+  "title": "Transition probabilities on orthocomplemented projective planes",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "2",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Hewitt, Alastair",
+      "affiliation": "antÉ – Institute for Research in Anticipatory Systems",
+      "orcid": "0009-0005-0373-993X"
+    }
+  ],
+  "description": "<p>Call a map p from pairs (x,P), with x a point and P an element of an orthocomplemented projective plane, to [0,1] a transition probability if p(x,P) is 1 exactly when x ≤ P and 0 exactly when x ≤ P⊥, if p(x,P) + p(x,P⊥) = 1, and if it obeys the chain law p(x,Q) = p(x,P) p(x_P,Q) for Q ≤ P and x not below P⊥, where x_P = (x ∨ P⊥) ∧ P. We show that an orthocomplemented projective plane carries a transition probability if and only if it is isomorphic to a subplane of ℝP², ℂP², ℍP² or 𝕆P² closed under ∨, ∧ and ⊥, and that every transition probability on it is the restriction of the standard one. Without coordinates, the chain law makes every transition probability symmetric and every line a translation line, so the plane is Moufang; on Moufang planes coordinates give the rest, with no classification of orthocomplementations. So at rank three, where the coordinatization theorem does not apply, the chain law leaves only the classical planes and excludes third-order interference. Under the second set of axioms of Cassinelli and Lahti, in finite dimension, the model is that of H₃(ℝ), H₃(ℂ), H₃(ℍ) or H₃(𝕆). On test spaces with finite tests, a family of weights certain exactly at their own outcomes and closed under conditioning on events leaves only classical planes as factors of height three. With the maximum in place of the sum the chain law no longer forces the Moufang property: triangle buildings with a polarity give orthocomplemented planes that are not Moufang and carry symmetric transition possibilities other than the trivial one. Such buildings can have finite residues: at the two ends of an edge that the polarity reverses without fixing a chamber, the depths give transition possibilities that are transposes of each other, their weighted geometric means form a segment whose midpoint is the only symmetric one, and an exotic triangle building of order 3 has such a polarity and a plane at infinity that is not Moufang.</p><p>The record holds the LaTeX source, the compiled PDF and the folder anc with the scripts that check identities used in the proofs, with their recorded runs. Version 2, December 2026; CHANGES.md lists the changes from version 1. Companion paper: Transition probabilities with the chain law fix the scalars of a Hermitian space.</p>",
+  "keywords": [
+    "transition probability",
+    "chain law",
+    "orthocomplemented projective plane",
+    "Moufang plane",
+    "octonionic projective plane",
+    "Euclidean Jordan algebra",
+    "third-order interference",
+    "test space",
+    "triangle building",
+    "polarity"
+  ]
+}

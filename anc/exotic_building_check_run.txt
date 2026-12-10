@@ -1,0 +1,7 @@
+V_2: 20000 random Pappus hexagons; flags reached 52; hexagons per flag 344..418; failing hexagons 13420; flags with a failing hexagon 52
+   failing per flag: 223..290 of 344..418
+H(Z/9): 20000 random Pappus hexagons; flags reached 52; hexagons per flag 347..454; failing hexagons 0; flags with a failing hexagon 0
+H(F3[t]/t^2): 20000 random Pappus hexagons; flags reached 52; hexagons per flag 346..432; failing hexagons 0; flags with a failing hexagon 0
+certificate: 52 hexagons written to exotic_building_certificate.txt
+
+645294 checks, 0 failures

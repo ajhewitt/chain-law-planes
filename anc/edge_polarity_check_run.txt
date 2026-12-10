@@ -1,0 +1,16 @@
+(A), (B) tau flips the edge L0 L1; its permutation of the four chambers: {(1, 0): (0, 1), (0, 1): (1, 0), (1, 1): (1, 2), (1, 2): (1, 1)}
+(C)-(G), (J) on 400 random pairs (70 odd and 330 even y); D table {(False, False, False): 180, (True, False, True): 74, (False, False, True): 73, (False, True, False): 37, (True, True, False): 13, (False, True, True): 20}
+(K) on 244 pairs (odd x, even y): depth 1 exactly on the 168 pairs without D(y, x)
+(K2) Corollary 4.3.10 on 450 random configurations at three vertices; the steps of (K) on 248 pairs
+(P) on 154 triangles: both ends of the edge lie in the apartment of {y, A, B}
+(O) residues of e1, e2, (1, 1, 3) at L0: [(1, 0, 0), (0, 1, 0), (1, 1, 0)]; L0 in their apartment: False
+(L) Pi_m = 1 on 200 odd pairs; 40 even pairs with Pi_m < 1 joined through a third even point
+(M) exactly one odd point in each of 200 random frames
+(H) on 300 points with an orthogonal pair on a line through each: (T2') for Pi_L0, Pi_L1, Pi_1/2; the product inequality
+(C) the residue condition fails at the point neighbour of L0 at e1: True; distance type to its image (1, 2)
+(C) the residue condition fails at the line neighbour of L0 missing P0: True; distance type to its image (3, 0)
+(C) the residue condition fails at the chamber vertex M_(1,0): True; distance type to its image (1, 1)
+(I) an odd x and an even y with Pi_L0(y, x) = 1 and Pi_N1(x, y) = 1/3 exist: True
+(N) control q': tau on chambers {(1, 0): (0, 1), (0, 1): (1, 0), (1, 1): (1, 1), (1, 2): (1, 2)}; (E) at L0 (predicted, found) {(False, False): 337, (True, True): 63}
+11134 checks, 0 failures
+all checks passed

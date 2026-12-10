@@ -1,0 +1,35 @@
+Run: 2026-12-06 17:38 UTC, Python 3.13.18 (standard library only)
+
+$ python3 -I -B possibility_building_check.py
+--- A: the block construction of Lemma D.1 on PG(2, 101), non-absolute part
+PASS A1 U1, U2, U3 and closure under tau hold after each of 600 steps ({'flag': 175, 'points': 168, 'blocks': 257, 'mates': 64})
+PASS A2 each step meets its requirement (a mate pair then shares a point and a line)
+PASS A3 the same with another seed ({'flag': 178, 'points': 182, 'blocks': 240, 'mates': 64})
+--- B: depths at the standard lattice of PG(2, Q((t))), form x^2 + y^2 + z^2
+PASS B1 Corollary 4.3.10 of Van Maldeghem 1988 on 400 configurations Q I L I P I M (143 with both depths > 0)
+PASS B2 (K1): p on z^perp has u(p, z) = 0
+PASS B3 (T2'): min(u(x, y^perp), u(x, y)) = 0 on 400 pairs, 231 of them at positive depth
+PASS B4 (T3): u(x, q^perp) = u(x, L^perp) + u(x_L, q^perp) on 400 configurations
+PASS B5 |q(w)| = N(w)^2 for the max norm N, so the possibility of the gauge N is c^u(x, y^perp)
+8 checks, 0 failed
+
+$ python3 -I -B possibility_building_check.py --mutate
+--- A: the block construction of Lemma D.1 on PG(2, 101), non-absolute part
+PASS A1 U1, U2, U3 and closure under tau hold after each of 600 steps ({'flag': 175, 'points': 168, 'blocks': 257, 'mates': 64})
+PASS A2 each step meets its requirement (a mate pair then shares a point and a line)
+PASS A3 the same with another seed ({'flag': 178, 'points': 182, 'blocks': 240, 'mates': 64})
+--- B: depths at the standard lattice of PG(2, Q((t))), form x^2 + y^2 + z^2
+PASS B1 Corollary 4.3.10 of Van Maldeghem 1988 on 400 configurations Q I L I P I M (143 with both depths > 0)
+PASS B2 (K1): p on z^perp has u(p, z) = 0
+PASS B3 (T2'): min(u(x, y^perp), u(x, y)) = 0 on 400 pairs, 231 of them at positive depth
+PASS B4 (T3): u(x, q^perp) = u(x, L^perp) + u(x_L, q^perp) on 400 configurations
+PASS B5 |q(w)| = N(w)^2 for the max norm N, so the possibility of the gauge N is c^u(x, y^perp)
+--- mutations
+detected A-mut1: extending a block without its mirror breaks closure under tau ['R block 0']
+detected A-mut2: both flags of a new block on the line x v y break U2 ['U2 block 4']
+detected A-mut3: a used point for a pair of blocks breaks U3 ['U3 pb blocks (3, 10) share 2']
+detected A-mut4: joining two blocks that already meet breaks U3 ['U3 pb blocks (2, 46) share 2']
+detected B-mut1: with x^2 + y^2 - 2z^2 (reduction isotropic) (T2') fails near (1, 1, 1)
+detected B-mut2: dropping u(L, M) from Corollary 4.3.10 is detected
+8 checks, 0 failed
+6 mutated checks, 0 missed

@@ -1,0 +1,38 @@
+(A), (B) tau flips the edge L0 L1; its permutation of the four chambers: {(1, 0): (0, 1), (0, 1): (1, 0), (1, 1): (1, 2), (1, 2): (1, 1)}
+(C)-(G), (J) on 400 random pairs (70 odd and 330 even y); D table {(False, False, False): 180, (True, False, True): 74, (False, False, True): 73, (False, True, False): 47, (True, True, True): 8, (True, True, False): 5, (False, True, True): 10}
+(K) on 244 pairs (odd x, even y): depth 1 exactly on the 179 pairs without D(y, x)
+(K2) Corollary 4.3.10 on 450 random configurations at three vertices; the steps of (K) on 248 pairs
+(P) on 154 triangles: both ends of the edge lie in the apartment of {y, A, B}
+(O) residues of e1, e2, (1, 1, 3) at L0: [(1, 0, 0), (0, 1, 0), (1, 1, 0)]; L0 in their apartment: False
+(L) Pi_m = 1 on 200 odd pairs; 40 even pairs with Pi_m < 1 joined through a third even point
+(M) exactly one odd point in each of 200 random frames
+(H) on 300 points with an orthogonal pair on a line through each: (T2') for Pi_L0, Pi_L1, Pi_1/2; the product inequality
+(C) the residue condition fails at the point neighbour of L0 at e1: True; distance type to its image (1, 2)
+(C) the residue condition fails at the line neighbour of L0 missing P0: True; distance type to its image (3, 0)
+(C) the residue condition fails at the chamber vertex M_(1,0): True; distance type to its image (1, 1)
+(I) an odd x and an even y with Pi_L0(y, x) = 1 and Pi_N1(x, y) = 1/3 exist: True
+(N) control q': tau on chambers {(1, 0): (0, 1), (0, 1): (1, 0), (1, 1): (1, 1), (1, 2): (1, 2)}; (E) at L0 (predicted, found) {(False, False): 280, (True, True): 67, (False, True): 53}
+11149 checks, 1250 failures
+   failed: (C) the residue condition (E) at L0 and L1 (56)
+   failed: (D) Pi_L0 = Pi_N3 (64)
+   failed: (D) Pi_L0 Pi_L1 = Pi_N1^2 (90)
+   failed: (D) Pi_L1 = Pi_N1/3 (82)
+   failed: (D) Pi_L1(x,y) = Pi_L0(y,x) (93)
+   failed: (D) u_L0 - u_L1 = [x odd] - [y odd] (40)
+   failed: (F) odd y: (y^perp)^(1) misses P0 (40)
+   failed: (G) D(odd, odd) never (8)
+   failed: (H) (T2') for Pi_1/2 at x (53)
+   failed: (H) (T2') for Pi_L0 at x (46)
+   failed: (H) (T2') for Pi_L1 at x (5)
+   failed: (H) the product inequality at x (7)
+   failed: (K) x odd, y even, no D(y, x): u_L0(x, y^perp) = 1 (22)
+   failed: (K) x odd, y even: u_L0(x, y^perp) - u_L0(y, x^perp) = 1 (34)
+   failed: (K) x odd, y even: u_L0(x, y^perp) >= 2 iff D(y, x) (22)
+   failed: (K2) (D4'): u_w(y', x) = u_v(y'^perp, x^perp) (41)
+   failed: (K2) Corollary 4.3.10 for x, x v y, y', y^perp (71)
+   failed: (K2) equal residue lines of x^perp and y'^perp force D(y, x) (41)
+   failed: (K2) u_v(x, y^perp) = 1 + u_v(x^perp, y'^perp) (98)
+   failed: (K2) y^(1) lies on (y'^perp)^(1) (108)
+   failed: (L) Pi_m = 1 on odd pairs (176)
+   failed: (N) for q' (E) at L0 fails exactly at even y with a fixed line y^(1) v P0 (53)
+CHECKS FAILED

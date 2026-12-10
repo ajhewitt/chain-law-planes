@@ -1,0 +1,6 @@
+seed 20261201:
+(a) 12 configurations over Q(i), each with q(a,b) != q(b,a); (b) 2 trials on the octonion plane
+132 exact checks, all passed
+seed 7:
+(a) 12 configurations over Q(i), each with q(a,b) != q(b,a); (b) 2 trials on the octonion plane
+132 exact checks, all passed
