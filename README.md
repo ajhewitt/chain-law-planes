@@ -7,6 +7,7 @@ This repository holds the paper and the scripts that accompany it:
 - `chain_law_projective_planes.tex`: the LaTeX source, a single file with no external figures;
 - `chain_law_projective_planes.pdf`: the compiled paper;
 - `anc/`: the ancillary scripts and their recorded runs; `anc/README.txt` lists what each script checks and how to run it.
+- `sn/`: the same paper in the Springer Nature journal template, generated from the source by `sn/make_sn.py`; `sn/README.md` explains how.
 
 An orthocomplemented projective plane carries a transition probability if and only if it is isomorphic to a subplane of the real, complex, quaternionic or octonionic projective plane closed under joins, meets and the orthocomplement, and every transition probability is then the restriction of the standard one. Without coordinates, the chain law makes the plane Moufang; coordinates then give the rest, with no classification of orthocomplementations. With the maximum in place of the sum, the chain law no longer forces the Moufang property: triangle buildings with a polarity give orthocomplemented planes that are not Moufang and carry symmetric transition possibilities other than the trivial one. Such buildings can have finite residues: when the polarity reverses an edge without fixing a chamber, the transition possibilities read from the two ends of the edge are transposes of each other, their weighted geometric means form a segment whose midpoint is the only symmetric one, and an exotic triangle building of order 3 has such a polarity and a plane at infinity that is not Moufang.
 
@@ -34,6 +35,8 @@ This branch, `next`, holds the work toward version 2.1. It may change before the
 ## Licence
 
 The paper and the scripts are licensed under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0); see [`LICENSE.md`](LICENSE.md).
+
+The class file `sn/sn-jnl.cls` is Springer Nature's and is distributed under the LaTeX Project Public License 1.3c; it is not covered by this licence.
 
 ## Contact
 
