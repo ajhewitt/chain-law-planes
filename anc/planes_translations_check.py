@@ -9,10 +9,10 @@ The identities must hold on these planes; the script does not test the proofs.
 Run:  python3 -I -B planes_translations_check.py SEED TRIALS SUB
 planes_translations_check_run.txt records seeds 5 and 77, 5 trials each, for C, H and O.
 """
-import contextlib, importlib.util, io, pathlib, sys
+import contextlib, importlib.util, io, os, pathlib, sys
 from fractions import Fraction as Fr
 
-HERE = pathlib.Path(__file__).resolve().parent
+HERE = pathlib.Path(os.path.abspath(__file__)).parent
 seed = sys.argv[1] if len(sys.argv) > 1 else '5'
 trials = int(sys.argv[2]) if len(sys.argv) > 2 else 3
 sub = sys.argv[3] if len(sys.argv) > 3 else 'O'

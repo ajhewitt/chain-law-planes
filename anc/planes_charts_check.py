@@ -13,10 +13,10 @@ have entries in the rational complex numbers, quaternions or octonions, so the c
 subplanes H_3(A, diag(1, 2, 3)) for A = Q(i), the rational quaternions, the rational octonions.
 planes_charts_check_run.txt records seeds 11 and 2026, 6 trials each, for C, H and O.
 """
-import contextlib, importlib.util, io, pathlib, random, sys
+import contextlib, importlib.util, io, os, pathlib, random, sys
 from fractions import Fraction as Fr
 
-spec = importlib.util.spec_from_file_location("mpc", pathlib.Path(__file__).resolve().parent / "moufang_polarity_check.py")
+spec = importlib.util.spec_from_file_location("mpc", pathlib.Path(os.path.abspath(__file__)).parent / "moufang_polarity_check.py")
 with contextlib.redirect_stdout(io.StringIO()):
     mpc = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mpc)

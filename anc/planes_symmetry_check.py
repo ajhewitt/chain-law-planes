@@ -14,9 +14,9 @@ not test the proofs.
 Run:  python3 -I -B planes_symmetry_check.py SEED TRIALS
 planes_symmetry_check_run.txt records seeds 20261201 and 7, 2 trials each.
 """
-import contextlib, importlib.util, io, pathlib, random, sys
+import contextlib, importlib.util, io, os, pathlib, random, sys
 from fractions import Fraction as Fr
-spec = importlib.util.spec_from_file_location("mpc", pathlib.Path(__file__).resolve().parent / "moufang_polarity_check.py")
+spec = importlib.util.spec_from_file_location("mpc", pathlib.Path(os.path.abspath(__file__)).parent / "moufang_polarity_check.py")
 with contextlib.redirect_stdout(io.StringIO()):
     mpc = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mpc)
