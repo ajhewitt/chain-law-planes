@@ -11,7 +11,7 @@ This repository holds the paper and the scripts that accompany it:
 
 An orthocomplemented projective plane carries a transition probability if and only if it is isomorphic to a subplane of the real, complex, quaternionic or octonionic projective plane closed under joins, meets and the orthocomplement, and every transition probability is then the restriction of the standard one. Without coordinates, the chain law makes the plane Moufang; coordinates then give the rest, with no classification of orthocomplementations. With the maximum in place of the sum, the chain law no longer forces the Moufang property: triangle buildings with a polarity give orthocomplemented planes that are not Moufang and carry symmetric transition possibilities other than the trivial one. Such buildings can have finite residues: when the polarity reverses an edge without fixing a chamber, the transition possibilities read from the two ends of the edge are transposes of each other, their weighted geometric means form a segment whose midpoint is the only symmetric one, and an exotic triangle building of order 3 has such a polarity and a plane at infinity that is not Moufang.
 
-The companion paper, *Transition probabilities with the chain law fix the scalars of a Hermitian space*, is at [ajhewitt/chain-law-hermitian](https://github.com/ajhewitt/chain-law-hermitian); the two papers cite each other.
+The companion paper, *Transition probabilities with the chain law fix the scalars of a Hermitian space*, is at [ajhewitt/chain-law-hermitian](https://github.com/ajhewitt/chain-law-hermitian) and on Zenodo, [doi:10.5281/zenodo.25033266](https://doi.org/10.5281/zenodo.25033266); the two papers cite each other.
 
 ## Building the PDF
 
@@ -30,7 +30,7 @@ Each script ends by reporting whether its checks passed, and the `*_run.txt` fil
 
 ## Versions
 
-This branch, `next`, holds the work toward version 2.1. It may change before the release and is not archived; the released version 2 is on `main` and on Zenodo. [`CHANGES.md`](CHANGES.md) lists what has changed since version 2, and what changed from version 1 to version 2.
+This branch, `next`, holds the work toward version 2.1. It may change before the release and is not archived; the released version 2 is on `main` and on Zenodo, where [doi:10.5281/zenodo.25033319](https://doi.org/10.5281/zenodo.25033319) refers to all versions. [`CHANGES.md`](CHANGES.md) lists what has changed since version 2, and what changed from version 1 to version 2.
 
 ## Licence
 
