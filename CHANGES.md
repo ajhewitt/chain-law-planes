@@ -2,7 +2,24 @@
 
 ## Version 2.2 (in preparation)
 
-Every theorem, lemma, proposition, example, remark, appendix and equation that version 2.1 numbered keeps its number.
+The maximum in place of the sum moves to its own paper, *Transition possibilities: the chain law with a maximum in place of the sum* ([ajhewitt/chain-law-maxxing](https://github.com/ajhewitt/chain-law-maxxing)), cited as [He3]; Section 5 and Appendix D of version 2.1 are now its Section 4 and Appendix B, with Theorem 7 and Corollary 8 as its Theorem 3 and Corollary 4. Theorems 1–6, Sections 1–4, Appendices A–C and all equations keep their numbers.
+
+- Section 5 and Appendix D are removed. The abstract, the introduction, Remark 4.1(b), Section 9 (now 8) and Appendix E (now D) point to [He3] in their place.
+- `anc/`: the scripts `possibility_building_check.py`, `gauge_edge_check.py`, `edge_polarity_check.py`, `exotic_building_check.py`, `pappus_lemma_check.py`, `pappus_identity_check.py` and `apartment_lemma_check.py`, with their recorded runs and `exotic_building_certificate.txt`, move to the folder `anc` of [He3].
+- The paper on Hermitian spaces is cited as [He1] (it was [He]), with the numbers of its version 2.2: Theorem 4, Corollary 5, Example 4.3, Section 4, and Lemmas C.5, C.6 and Proposition C.7 (they were Theorem 6, Corollary 7, Example 5.3, Section 5, and Lemmas D.5, D.6 and Proposition D.7); its Theorem 4 and Proposition 4.11, cited in version 2.1, are now Theorem 1 and Proposition 3.11 of [He3].
+- Bibliography: [He3] is added; Cartwright, Mantero, Steger and Zappa (1993), Cartwright, Młotkowski and Steger (1994), Garrett (1997), Meierfrankenfeld and Hall (2006), Norledge (2021), Ronan (1989), Rousseau (2004), Struyve and Van Maldeghem (2011), Tits (1981) and Van Maldeghem (1988), cited only in Section 5 and Appendix D, are removed.
+
+Old and new numbers:
+
+| Version 2.1 | Version 2.2 |
+|---|---|
+| Section 5, Appendix D | [He3], Section 4 and Appendix B |
+| Section 6, Theorem 9, Corollary 10 | Section 5, Theorem 7, Corollary 8 |
+| Section 7, Definition 7.1, Theorem 11, Lemmas 7.2–7.5, Remark 7.6 | Section 6, Definition 6.1, Theorem 9, Lemmas 6.2–6.5, Remark 6.6 |
+| Sections 8 and 9 | Sections 7 and 8 |
+| Appendix E | Appendix D |
+
+Since version 2.1, also:
 
 - Section 8, *Test spaces and the projection postulate*: Zhong's transition probability spaces, which have the chain law among their axioms and whose representation needs four mutually orthogonal states, are named beside Guz's axiomatics; the question he leaves open on the division ring has the same answer. Bibliography: Zhong (2015).
 - `.zenodo.json`: the description gives a link to the PDF, the current abstract and the companion paper's DOI.

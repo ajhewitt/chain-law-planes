@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Transition probabilities on orthocomplemented projective planes"
-version: "2.1"
+version: "2.2"
 license: CC-BY-4.0
 repository-code: "https://github.com/ajhewitt/chain-law-planes"
 authors:
@@ -19,7 +19,6 @@ keywords:
   - Euclidean Jordan algebra
   - third-order interference
   - test space
-  - triangle building
   - polarity
 preferred-citation:
   type: article
