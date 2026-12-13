@@ -4,6 +4,7 @@
 
 Every theorem, lemma, proposition, example, remark, appendix and equation that version 2.1 numbered keeps its number.
 
+- Section 8, *Test spaces and the projection postulate*: Zhong's transition probability spaces, which have the chain law among their axioms and whose representation needs four mutually orthogonal states, are named beside Guz's axiomatics; the question he leaves open on the division ring has the same answer. Bibliography: Zhong (2015).
 - `.zenodo.json`: the description gives a link to the PDF, the current abstract and the companion paper's DOI.
 
 ## Version 2.1 (December 2026)
