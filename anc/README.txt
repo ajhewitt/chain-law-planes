@@ -32,5 +32,5 @@ Four of the scripts load moufang_polarity_check.py from this folder, directly or
 planes_charts_check.py, so keep the files together.
 
 The scripts check identities on planes where they must hold. They do not test the proofs. The
-scripts for the maximum in place of the sum, which version 2.1 of this paper included, are in the
-folder anc of https://github.com/ajhewitt/chain-law-maxxing.
+scripts for the maximum in place of the sum, which version 2.1 of this paper included, are not
+part of version 2.2; the record of version 2.1 on Zenodo keeps them.
