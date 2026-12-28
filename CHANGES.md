@@ -1,5 +1,13 @@
 # Changes
 
+## Version 2.3 (in preparation)
+
+No statement and no proof has changed, and all numbers are those of version 2.2.
+
+- Section 7, *Symmetry and interference*: symmetry gives the chain law at every rank, if every pure state has a filter; and if the transition probabilities of a projective state space are symmetric, it has the covering law and no third-order interference (*Filters leave pure states pure*).
+- Bibliography: Hewitt (*Filters leave pure states pure*). The companion paper is cited by its version 2.2, with the DOI of that version and the DOI for all versions.
+- `.zenodo.json`: the description is the abstract alone; the link to the PDF and the contents of the record are in the notes, and the companion paper is listed as a cited work.
+
 ## Version 2.2 (December 2026)
 
 The maximum in place of the sum is left out: Section 5 and Appendix D of version 2.1, with Theorem 7 and Corollary 8, are removed, and the paper no longer refers to them. Version 2.1 on Zenodo keeps them. Theorems 1–6, Sections 1–4, Appendices A–C and all equations keep their numbers.
