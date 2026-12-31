@@ -1,6 +1,6 @@
 # Changes
 
-## Version 2.3 (in preparation)
+## Version 2.3 (December 2026)
 
 No statement and no proof has changed, and all numbers are those of version 2.2.
 
